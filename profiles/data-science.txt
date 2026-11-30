@@ -1,0 +1,5 @@
+cask	visual-studio-code
+cask	obsidian
+formula	uv
+formula	jq
+formula	git

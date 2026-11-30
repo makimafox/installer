@@ -1,0 +1,11 @@
+cask	visual-studio-code
+cask	github
+cask	docker
+formula	git
+formula	gh
+formula	jq
+formula	fzf
+formula	ripgrep
+formula	starship
+cask	claude-code
+cask	codex

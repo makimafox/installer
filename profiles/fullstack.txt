@@ -1,0 +1,11 @@
+cask	visual-studio-code
+cask	google-chrome
+cask	bruno
+formula	git
+formula	node
+formula	bun
+formula	gh
+formula	jq
+formula	httpie
+cask	claude-code
+cask	codex

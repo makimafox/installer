@@ -1,0 +1,7 @@
+cask	docker
+formula	git
+formula	gh
+formula	go
+formula	rust
+formula	jq
+formula	fzf

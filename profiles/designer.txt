@@ -1,0 +1,5 @@
+cask	figma
+cask	obsidian
+cask	raycast
+cask	rectangle
+formula	git

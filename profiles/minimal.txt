@@ -1,0 +1,3 @@
+cask	google-chrome
+formula	git
+formula	jq

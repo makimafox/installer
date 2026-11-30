@@ -1,0 +1,14 @@
+Visual Studio Code	visual-studio-code	cask	Development	Code editor
+Cursor	cursor	cask	Development	AI code editor
+Google Chrome	google-chrome	cask	Browsers	Web browser
+Firefox	firefox	cask	Browsers	Web browser
+GitHub Desktop	github	cask	Development	Git client
+Docker Desktop	docker	cask	Development	Containers
+Bruno	bruno	cask	API Development	API client
+HTTPie Desktop	httpie	cask	API Development	API client
+Raycast	raycast	cask	Productivity	Launcher
+Rectangle	rectangle	cask	Utilities	Window manager
+Obsidian	obsidian	cask	Productivity	Notes
+Figma	figma	cask	Design	Collaborative design
+Claude Code	claude-code	cask	Development	Terminal-based AI coding assistant
+OpenAI Codex	codex	cask	Development	OpenAI coding agent for the terminal

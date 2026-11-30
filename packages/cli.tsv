@@ -1,0 +1,13 @@
+Git	git	formula	Development	Version control
+Bun	bun	formula	Programming Languages	JavaScript runtime
+Node.js	node	formula	Programming Languages	JavaScript runtime
+uv	uv	formula	Programming Languages	Python package manager
+Rust	rust	formula	Programming Languages	Rust toolchain
+Go	go	formula	Programming Languages	Go toolchain
+jq	jq	formula	Utilities	JSON processor
+fzf	fzf	formula	Terminal	Fuzzy finder
+ripgrep	ripgrep	formula	Terminal	Fast search
+bat	bat	formula	Terminal	Syntax highlighter
+starship	starship	formula	Terminal	Shell prompt
+gh	gh	formula	DevOps	GitHub CLI
+httpie	httpie	formula	API Development	HTTP client
